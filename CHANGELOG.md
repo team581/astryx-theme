@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/team581/astryx-theme/compare/v1.1.1...v1.2.0) (2026-12-02)
+
+
+### Features
+
+* add DogLog Studio icon ([f202ab4](https://github.com/team581/astryx-theme/commit/f202ab432319767fe8f0be62c3068294cff9a322))
+
 ## [1.1.1](https://github.com/team581/astryx-theme/compare/v1.1.0...v1.1.1) (2026-11-26)
 
 
