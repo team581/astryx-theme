@@ -1,6 +1,6 @@
-import type { IconName } from '@astryxdesign/core/Icon';
+import type { IconName, NamespacedIconName } from '@astryxdesign/core/Icon';
 import { type ReactNode, createElement } from 'react';
-import type { LucideIcon } from 'lucide-react';
+import { createLucideIcon, type LucideIcon } from 'lucide-react';
 import ArrowDownIcon from 'lucide-react/icons/arrow-down';
 import ArrowUpIcon from 'lucide-react/icons/arrow-up';
 import ArrowUpDownIcon from 'lucide-react/icons/arrow-up-down';
@@ -31,10 +31,30 @@ import UploadIcon from 'lucide-react/icons/upload';
 import WrenchIcon from 'lucide-react/icons/wrench';
 import XIcon from 'lucide-react/icons/x';
 
+// DogLog Studio's favicon scaled into Lucide's 24 × 24 canvas, with its squircle as an outline
+const DogLogStudioIcon = createLucideIcon({
+	name: 'doglog-studio',
+	size: 24,
+	node: [
+		['rect', { x: 1.6875, y: 1.6875, width: 20.625, height: 20.625, rx: 4.125, strokeWidth: 1.375, key: 'frame' }],
+		['path', { d: 'M17.5 1V4.4375M17.5 8.5625V23', strokeWidth: 1.375, strokeLinecap: 'butt', key: 'playhead' }],
+		[
+			'path',
+			{
+				d: 'M1 17.5H12A2.75 2.75 0 0 0 12 12H9.25A2.75 2.75 0 0 1 9.25 6.5H15.4375',
+				strokeWidth: 2.75,
+				strokeLinecap: 'butt',
+				key: 'trace',
+			},
+		],
+		['circle', { cx: 17.5, cy: 6.5, r: 2.0625, strokeWidth: 1.375, key: 'cursor' }],
+	],
+});
+
 const icon = (Icon: LucideIcon) => createElement(Icon, { size: '1em', 'aria-hidden': true });
 
-/** Astryx's semantic icons drawn with Lucide, so they match the rest of an app's icons */
-export const team581Icons: Record<IconName, ReactNode> = {
+/** Lucide artwork for Astryx's semantic icons, plus Team 581 product marks */
+export const team581Icons = {
 	close: icon(XIcon),
 	chevronDown: icon(ChevronDownIcon),
 	chevronLeft: icon(ChevronLeftIcon),
@@ -64,4 +84,5 @@ export const team581Icons: Record<IconName, ReactNode> = {
 	wrench: icon(WrenchIcon),
 	stop: icon(SquareIcon),
 	microphone: icon(MicIcon),
-};
+	'team581:doglog-studio': icon(DogLogStudioIcon),
+} satisfies Record<IconName | NamespacedIconName, ReactNode>;
