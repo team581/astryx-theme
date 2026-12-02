@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/team581/astryx-theme/compare/v1.2.0...v1.2.1) (2026-12-02)
+
+
+### Performance Improvements
+
+* precompute the Team 581 color palette ([a245025](https://github.com/team581/astryx-theme/commit/a2450253134d858adb0daae4efbb07adda70cf8a))
+
 ## [1.2.0](https://github.com/team581/astryx-theme/compare/v1.1.1...v1.2.0) (2026-12-02)
 
 
