@@ -4,9 +4,10 @@
 		"module": "NodeNext",
 		"moduleResolution": "NodeNext",
 		"target": "ES2022",
+		"types": ["node"],
 		"declaration": true,
 		"skipLibCheck": true,
 		"noEmit": true
 	},
-	"include": ["themes/**/*.ts", "knip.config.ts"]
+	"include": ["themes/**/*.ts", "scripts/**/*.ts", "knip.config.ts"]
 }
