@@ -21,6 +21,7 @@ import EllipsisIcon from 'lucide-react/icons/ellipsis';
 import ExternalLinkIcon from 'lucide-react/icons/external-link';
 import EyeOffIcon from 'lucide-react/icons/eye-off';
 import FunnelIcon from 'lucide-react/icons/funnel';
+import GripVerticalIcon from 'lucide-react/icons/grip-vertical';
 import InfoIcon from 'lucide-react/icons/info';
 import MenuIcon from 'lucide-react/icons/menu';
 import MicIcon from 'lucide-react/icons/mic';
@@ -84,5 +85,6 @@ export const team581Icons = {
 	wrench: icon(WrenchIcon),
 	stop: icon(SquareIcon),
 	microphone: icon(MicIcon),
+	drag: icon(GripVerticalIcon),
 	'team581:doglog-studio': icon(DogLogStudioIcon),
 } satisfies Record<IconName | NamespacedIconName, ReactNode>;
