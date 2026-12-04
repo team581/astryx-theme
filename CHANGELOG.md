@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/team581/astryx-theme/compare/v1.2.1...v1.3.0) (2026-12-04)
+
+
+### Features
+
+* support Astryx 0.7.18 ([8fff053](https://github.com/team581/astryx-theme/commit/8fff053ca1129cb38cd8fa2fd4518216c34822b1))
+
 ## [1.2.1](https://github.com/team581/astryx-theme/compare/v1.2.0...v1.2.1) (2026-12-02)
 
 
