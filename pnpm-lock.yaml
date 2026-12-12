@@ -197,10 +197,10 @@ importers:
     devDependencies:
       '@astryxdesign/cli':
         specifier: 0.7.18
-        version: 0.7.18(@astryxdesign/core@0.7.18(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        version: 0.7.18(@astryxdesign/core@0.7.22(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@astryxdesign/core':
-        specifier: 0.7.18
-        version: 0.7.18(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 0.7.22
+        version: 0.7.22(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tsconfig/recommended':
         specifier: 1.0.14
         version: 1.0.14
@@ -247,8 +247,8 @@ packages:
       '@astryxdesign/core':
         optional: true
 
-  '@astryxdesign/core@0.7.18':
-    resolution: {integrity: sha512-Tzkf6NZAOyML2we/d/CZgZDeN14Y4ZmeoDSTMRD2Ec2eCNVqcgBHL1vk2pZQjg6wKvwZSeHqpgHnOaaRcNP09g==}
+  '@astryxdesign/core@0.7.22':
+    resolution: {integrity: sha512-oxzlGdpCy3kPRUyGenFNCPjjRQbTGS8DnEaurnLZHWjAUW+PiOsSAugPc1z/yVwhzvA8yjx1mZSppWVr5e7ujA==}
     peerDependencies:
       '@stylexjs/stylex': ^0.19.0
       react: '>=19.0.0'
@@ -1692,7 +1692,7 @@ packages:
 
 snapshots:
 
-  '@astryxdesign/cli@0.7.18(@astryxdesign/core@0.7.18(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
+  '@astryxdesign/cli@0.7.18(@astryxdesign/core@0.7.22(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/parser': 7.29.8
@@ -1716,13 +1716,13 @@ snapshots:
       recast: 0.23.21
       zod: 4.6.7
     optionalDependencies:
-      '@astryxdesign/core': 0.7.18(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@astryxdesign/core': 0.7.22(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
       - '@babel/preset-env'
       - canvas
       - supports-color
 
-  '@astryxdesign/core@0.7.18(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@astryxdesign/core@0.7.22(@stylexjs/stylex@0.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@stylexjs/stylex': 0.19.2
       intl-messageformat: 11.2.15

@@ -43,7 +43,7 @@
 	},
 	"devDependencies": {
 		"@astryxdesign/cli": "0.7.18",
-		"@astryxdesign/core": "0.7.18",
+		"@astryxdesign/core": "0.7.22",
 		"@tsconfig/recommended": "1.0.14",
 		"@tsconfig/strictest": "2.0.9",
 		"@types/node": "26.6.11",
