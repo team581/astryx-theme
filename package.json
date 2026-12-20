@@ -47,7 +47,7 @@
 		"@tsconfig/recommended": "1.0.14",
 		"@tsconfig/strictest": "2.0.9",
 		"@types/node": "26.6.12",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"knip": "6.50.0",
 		"lucide-react": "1.79.0",
 		"oxfmt": "0.81.0",
