@@ -52,7 +52,7 @@
 		"lucide-react": "1.79.0",
 		"oxfmt": "0.81.0",
 		"oxlint": "1.95.0",
-		"oxlint-tsgolint": "7.0.2009",
+		"oxlint-tsgolint": "7.1.2000",
 		"react": "19.3.1",
 		"typescript": "6.0.3"
 	},
