@@ -1,6 +1,8 @@
 import type { KnipConfig } from 'knip';
 
 const config: KnipConfig = {
+	// Astryx loads the compiler API dynamically to type-check docs on TypeScript 7.
+	ignoreDependencies: ['@typescript/typescript6'],
 	entry: [
 		// Theme sources, the sidecar modules built beside them, and the font stylesheet apps import
 		'themes/*/*.ts',
