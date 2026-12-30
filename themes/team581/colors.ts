@@ -28,7 +28,6 @@ export const team581Seeds = {
 const darkNeutrals: Record<string, string> = {
 	// surface
 	'--color-background-body': '#110d0d',
-	'--color-background-muted': '#110d0d',
 	// surfaceContainerLow
 	'--color-background-card': '#181212',
 	// surfaceContainer
@@ -46,9 +45,19 @@ const darkNeutrals: Record<string, string> = {
 	'--color-skeleton': '#504645',
 };
 
+/**
+ * Warm fills, light then dark. Muted and neutral are tints of the text color so they show on every background, including
+ * the page. Astryx's palette makes muted the same color as the page, and leaves neutral and track a cool gray.
+ */
+const fills: ThemePalette['tokens'] = {
+	'--color-background-muted': ['#1f1a1a0f', '#f2e2e014'],
+	'--color-neutral': ['#1f1a1a1a', '#f2e2e029'],
+	'--color-track': ['#d8d3d3', '#504645'],
+};
+
 const seedPalette = themePalette(team581Seeds);
 
-/** The Team 581 palette: Astryx's palette from the seeds, with Material 3's neutrals in dark mode */
+/** The Team 581 palette: Astryx's palette from the seeds, with warm fills and Material 3's neutrals in dark mode */
 export const team581Palette: ThemePalette = {
 	...seedPalette,
 	tokens: {
@@ -56,5 +65,6 @@ export const team581Palette: ThemePalette = {
 		...Object.fromEntries(
 			Object.entries(darkNeutrals).map(([token, dark]) => [token, [seedPalette.tokens[token]![0], dark] as const]),
 		),
+		...fills,
 	},
 };

@@ -39,8 +39,15 @@ export const team581Theme = defineTheme({
 		'--radius-container': '10px',
 		'--radius-page': '14px',
 	},
-	// Tooltips paint the inverted surface with surface-colored text, but leave the secondary colors for the normal surface
 	components: {
+		// These have only a fill to show their shape, so they need more contrast than a muted background
+		'progress-bar': {
+			base: { '--color-background-muted': 'var(--color-track)' },
+		},
+		'slider-thumb': {
+			disabled: { '--color-background-muted': 'var(--color-track)' },
+		},
+		// Tooltips paint the inverted surface with surface-colored text, but leave the secondary colors for the normal surface
 		tooltip: {
 			base: {
 				'--color-text-secondary': 'color-mix(in srgb, var(--color-background-surface) 72%, transparent)',
