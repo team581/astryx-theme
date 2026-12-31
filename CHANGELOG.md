@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.1](https://github.com/team581/astryx-theme/compare/v1.3.0...v1.3.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update fontsource monorepo to v6 ([#11](https://github.com/team581/astryx-theme/issues/11)) ([24f54b7](https://github.com/team581/astryx-theme/commit/24f54b7e1da284a7a408165768c6e98d9ebe7627))
+* keep muted fills visible on the page background ([366edaa](https://github.com/team581/astryx-theme/commit/366edaaccaca62706e6be6fff968548e6bca5d6c))
+
 ## [1.3.0](https://github.com/team581/astryx-theme/compare/v1.2.1...v1.3.0) (2026-12-04)
 
 
