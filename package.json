@@ -50,7 +50,7 @@
 		"@types/react": "19.3.4",
 		"@typescript/typescript6": "6.0.2",
 		"knip": "6.59.0",
-		"lucide-react": "1.97.0",
+		"lucide-react": "1.98.0",
 		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
 		"react": "19.3.1",
