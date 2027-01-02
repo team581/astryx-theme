@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@fontsource-variable/ibm-plex-sans':
         specifier: ^6.0.0
-        version: 6.0.2
+        version: 6.0.3
       '@fontsource-variable/source-sans-3':
         specifier: ^6.0.0
         version: 6.0.2
@@ -464,8 +464,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fontsource-variable/ibm-plex-sans@6.0.2':
-    resolution: {integrity: sha512-wfWqqQ5O27vEkAUZedy5Nt50RHG07lzC+kM9fKwfjx+CUNEYEfiVmg1/2yFMyRod/EHsZnRn2RFqhFV7qvFgdw==}
+  '@fontsource-variable/ibm-plex-sans@6.0.3':
+    resolution: {integrity: sha512-cGp/RNqnw7k1W3qcDvsgAyYamHAWrnT3POg72DT+P5+rWi44fkWeu0WV5rOm8hbABzr8Ljwp4uXg8Eztmd+XBg==}
 
   '@fontsource-variable/source-sans-3@6.0.2':
     resolution: {integrity: sha512-iDXBu4BtdOomzBoLqimF4Ihf5QSzYmwzLnMpaWSjwecH1WQbNrBhx8C9WsKsYo0Sbv5OMqqcIimmnebTbtf7Cw==}
@@ -1993,7 +1993,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@fontsource-variable/ibm-plex-sans@6.0.2': {}
+  '@fontsource-variable/ibm-plex-sans@6.0.3': {}
 
   '@fontsource-variable/source-sans-3@6.0.2': {}
 
